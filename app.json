@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Voice Assistant",
+    "slug": "voice-assistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a2e"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.voiceassistant.app",
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "This app uses speech recognition to convert your voice to text.",
+        "NSMicrophoneUsageDescription": "This app needs microphone access to listen to your voice."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1a2e"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.voiceassistant.app"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow Voice Assistant to use the microphone for speech recognition.",
+          "speechRecognitionPermission": "Allow Voice Assistant to use speech recognition."
+        }
+      ]
+    ],
+    "scheme": "voiceassistant"
+  }
+}
